@@ -1,0 +1,7 @@
+Package: Root_Phenotyping_in_R
+Title: Root anatomy quantification pipeline
+Version: 0.1.0
+Authors@R: person(given="Ali Hassan Ali Taha Anany", email = "ali.anany@post.agr.cu.edu.eg", role = c("aut"))
+Description: Automated image-based phenotyping pipeline for root cross-sections.
+License: MIT
+Encoding: UTF-8
